@@ -9,3 +9,5 @@
 Обличчя для шапки Санти знаходить [picojs](https://github.com/nenadmarkus/picojs) (ліцензія MIT).
 
 Гравця з кімнати вирізає [MediaPipe Selfie Segmentation](https://github.com/google-ai-edge/mediapipe) (Google, ліцензія Apache-2.0).
+
+Музика: «Jingle Bells», «Щедрик», «We Wish You a Merry Christmas», «Deck the Halls», «Тиха ніч» та «У печері гірського короля» Едварда Гріга у власному аранжуванні. Інструменти: FluidR3 GM (ліцензія MIT).
